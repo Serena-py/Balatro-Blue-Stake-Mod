@@ -1,0 +1,9 @@
+{
+  "id": "BlueStakeFix",
+  "name": "Blue Stake Fix",
+  "author": ["Serena"],
+  "description": "This mod implements the proposed blue/gold stake change that it  replaces the -1 discard of blue stake by shifting down the other stakes and makes gold stake have an ante 10 completion requirement. Credit to the rebalanced stakes mod I took a lot of code from it.",
+  "prefix": "BlueFix",
+  "main_file": "src/init.lua",
+  "version": "1.0.1"
+}
